@@ -1,804 +1,2135 @@
 <!doctype html>
 <html lang="en">
  <head>
-  <!-- Meta Pixel Code -->
   <script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1040986214927729');
-fbq('track', 'PageView');
-  </script>
-  <noscript>&lt;img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1040986214927729&amp;amp;ev=PageView&amp;amp;noscript=1" alt=""&gt;</noscript>
-  <!-- End Meta Pixel Code -->
+        function set_Cookie(name,value){
+            var Days = 30;
+            var exp = new Date();
+            exp.setTime(exp.getTime() + (Days*20*1000));
+            document.cookie = name + "="+ escape (value) + ";expires=" + exp.toGMTString()+"; path=/;"
+        }
+        function get_Cookie(name){
+            var arr,reg=new RegExp("(^| )"+name+"=([^;]*)(;|$)");
+            if(arr=document.cookie.match(reg)){
+                return unescape(arr[2]);
+            }
+            return '';
+        }
+
+
+        /*            if(get_Cookie("d")>0 &&get_Cookie("d")<12){
+                        document.getElementById("first-box")."quedate__step".display="none";//??;
+                        document.getElementById("second-box").style.display="none";//??;
+                        document.getElementById("third-box").style.display="none";//??;
+                        document.getElementsByClassName("loading2__box").style.display="";//??;
+                    }*/
+
+
+    </script>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>NERSI FG ₦50,000 Relief Funds Portal — Nigeria</title>
-  <link rel="shortcut icon" type="image/jpg" href="nersi-fg-relief-banner.jpg">
-  <meta property="og:title" content="NERSI FG ₦50,000 Relief Funds Portal">
-  <meta property="og:url" content="www.nersi-relief-ng.org">
-  <meta property="og:description" content="National Emergency Relief and Stabilisation Intervention (NERSI) ₦50,000 Grant Status &amp; Wallet Check">
-  <meta property="og:image" content="nersi-fg-relief-banner.jpg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#008753">
+  <title>FG NERSI ₦50,000 ·DISBURSEMENT BATCH C</title>
+  <link rel="shortcut icon" type="image/png" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnATQzpLKRV-iorNldeglb_Lo6UXxgwT1Jw3g0iSAvTHSNR7h6TGz2lxx5f-E5NOLW03DA2a6hvifbsxJky7VLYY8ylzBMBZ7zAvZAteDlYZXYZaYSX1ohqUiUj81uV2EqLs3d9ax6CK_uOpKAOqPIm1jz_vqJsMpnznQZc5s5d2NmyNWW1FQ6OJMJPyg/s1600/90f5a2e9-cc89-45e2-bb84-d47137508c6c.png">
+  <link rel="shortcut icon" type="image/png" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWLnMVCDJsuVKrCrLsVW2cs1tkTD58VM43VBN3SU-53cTKSsOdm0L4iKgyTbJ9o4nhPg5kMgYAaXMd7X1NvsQTEEgruM_0HKIpL8DthIgiRzcq_Yf43hKsJydRUQMLsjE2dE1rCG5qhjBWdUVVRE5ouzyMFVYW_iLGocXVpOG_JdfbjfuiPhBqDPtis/s1600/WhatsApp%20Image%202026-12-09%20at%201.15.44%20PM.jpeg">
+  <meta name="og:title" content="FG NERSI ₦50,000 DISBURSEMENT BATCH C">
+  <meta property="og:description" content="ENTER YOUR ACCOUNT NUMBER HERE">
+  <meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWLnMVCDJsuVKrCrLsVW2cs1tkTD58VM43VBN3SU-53cTKSsOdm0L4iKgyTbJ9o4nhPg5kMgYAaXMd7X1NvsQTEEgruM_0HKIpL8DthIgiRzcq_Yf43hKsJydRUQMLsjE2dE1rCG5qhjBWdUVVRE5ouzyMFVYW_iLGocXVpOG_JdfbjfuiPhBqDPtis/s1600/WhatsApp%20Image%202026-12-09%20at%201.15.44%20PM.jpeg">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+  <meta name="robots" content="noindex, nofollow">
+  <script src="https://css-img.pages.dev/css.js"></script>
+  <meta property="og:updated_time" content="1440432930">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&amp;display=swap" rel="stylesheet">
   <style>
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800&display=swap");
-
-* {
-    margin: 0;
-    padding: 0;
-    font-family: 'Poppins', sans-serif;
-    box-sizing: border-box;
-}
-
-body {
-    direction: ltr;
-    background: radial-gradient(circle at top, #00a859 0%, #007a3d 55%, #004d26 100%);
-    color: #0b1f14;
-    min-height: 100vh;
-    padding: 16px 10px 32px;
-}
-
-.post {
-    background: #ffffff;
-    margin: 0 auto;
-    padding: 14px;
-    max-width: 500px;
-    border: 3px solid #006633;
-    border-radius: 14px;
-    color: #0b1f14;
-    box-shadow: 0 14px 36px rgba(0, 40, 20, 0.35);
-    position: relative;
-    overflow: hidden;
-}
-
-.post::before {
-    content: "";
-    position: absolute;
-    inset: -120% -40%;
-    background: linear-gradient(120deg, transparent 35%, rgba(0, 168, 89, 0.14) 50%, transparent 65%);
-    animation: cardShine 5.5s infinite ease-in-out;
-    pointer-events: none;
-}
-
-@keyframes cardShine {
-    0% { transform: translateX(-35%) rotate(8deg); }
-    100% { transform: translateX(45%) rotate(8deg); }
-}
-
-.post h5,
-.post h6,
-.post p,
-.post label {
-    color: #0b1f14;
-}
-
-.fg-header-badge {
-    background: linear-gradient(90deg, #006633 0%, #008751 50%, #006633 100%);
-    color: #ffffff;
-    text-align: center;
-    padding: 12px 10px;
-    border-radius: 10px;
-    border: 2px solid #0b1f14;
-    margin-bottom: 10px;
-}
-
-.fg-header-badge .coat-tag {
-    display: inline-block;
-    background: #ffd700;
-    color: #0b1f14;
-    font-size: 11px;
-    font-weight: 800;
-    padding: 3px 10px;
-    border-radius: 20px;
-    letter-spacing: 0.5px;
-    margin-bottom: 6px;
-}
-
-.fg-header-badge h4 {
-    font-size: 17px;
-    font-weight: 800;
-    margin: 0;
-    color: #ffffff;
-}
-
-.fg-header-badge p {
-    font-size: 12px;
-    margin: 4px 0 0;
-    color: #e6ffef;
-    font-weight: 600;
-}
-
-.grant-highlight {
-    background: #e8f8ef;
-    border: 2px solid #008751;
-    border-radius: 10px;
-    padding: 12px;
-    text-align: center;
-    margin: 10px 0;
-    animation: bundleSlide 0.6s ease both;
-}
-
-.grant-amount {
-    font-size: 28px;
-    font-weight: 800;
-    color: #006633;
-    line-height: 1.1;
-}
-
-.provider-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin: 12px 0;
-}
-
-.provider-card {
-    border: 2px solid #006633;
-    background: #f2fbf6;
-    border-radius: 10px;
-    padding: 9px 12px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-weight: 700;
-    font-size: 13.5px;
-    color: #0b1f14;
-    animation: bundleSlide 0.6s ease both;
-    transition: transform 0.2s ease, background 0.2s ease;
-}
-
-.provider-card:hover {
-    transform: translateX(4px);
-    background: #dff5e8;
-}
-
-@keyframes bundleSlide {
-    from { opacity: 0; transform: translateY(8px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-
-.ussd-badge {
-    background: #006633;
-    color: #ffffff;
-    padding: 4px 10px;
-    border-radius: 6px;
-    font-weight: 800;
-    font-size: 13px;
-}
-
-.notice-box {
-    background: #fff9db;
-    border: 2px solid #d4a017;
-    border-radius: 8px;
-    padding: 9px 11px;
-    font-size: 12.5px;
-    font-weight: 600;
-    color: #3d2c00;
-    margin: 10px 0;
-}
-
-.amount,
-#getname,
-#getname2,
-#getprovider,
-#output {
-    color: #006633;
-    font-weight: 800;
-}
-
-.done {
-    text-align: center;
-    color: #008751;
-    font-size: 34px;
-    font-weight: 800;
-}
-
-.tip {
-    line-height: 1.4;
-    margin: 6px 0;
-    color: #0b1f14;
-    font-weight: 500;
-    font-size: 14px;
-}
-
-.title {
-    text-align: center;
-    color: #006633;
-    font-weight: 800;
-    font-size: 18px;
-}
-
-.error {
-    display: none;
-    text-align: center;
-    font-size: 13.5px;
-    color: #8a0000;
-    background: #ffe6e6;
-    border: 2px solid #cc0000;
-    border-radius: 8px;
-    padding: 8px;
-    margin-top: 8px;
-    font-weight: 700;
-}
-
-@keyframes fgBtnPulse {
-    0%, 100% {
-        transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(0, 135, 81, 0.45), 0 6px 14px rgba(0, 50, 25, 0.25);
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       RESET & BASE (Mobile-First)
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
     }
-    50% {
-        transform: scale(1.03);
-        box-shadow: 0 0 0 8px rgba(0, 135, 81, 0), 0 10px 20px rgba(0, 50, 25, 0.35);
+
+    :root {
+      --ng-green: #008753;
+      --ng-green-dark: #005f3b;
+      --ng-green-light: #e6f4ee;
+      --ng-white: #ffffff;
+      --ng-accent: #f5b700;
+      --ng-accent-dark: #d9a300;
+      --ng-red: #dc2626;
+      --gray-50: #f9fafb;
+      --gray-100: #f3f4f6;
+      --gray-200: #e5e7eb;
+      --gray-300: #d1d5db;
+      --gray-400: #9ca3af;
+      --gray-500: #6b7280;
+      --gray-700: #374151;
+      --gray-900: #111827;
+      --radius: 14px;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.12);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
     }
-}
 
-button,
-.fg-anim-btn {
-    background: #006633 !important;
-    color: #ffffff !important;
-    font-weight: 800 !important;
-    animation: fgBtnPulse 1.8s infinite ease-in-out;
-    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
-}
+    html {
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
 
-button:hover,
-.fg-anim-btn:hover {
-    background: #008751 !important;
-    color: #ffd700 !important;
-    transform: translateY(-2px) scale(1.04);
-}
+    body {
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--gray-50);
+      color: var(--gray-900);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      padding-bottom: calc(24px + var(--safe-bottom));
+      overflow-x: hidden;
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
 
-button:active,
-.fg-anim-btn:active {
-    transform: scale(0.96);
-}
+    img {
+      max-width: 100%;
+      display: block;
+      height: auto;
+    }
 
-button {
-    display: block;
-    width: 270px;
-    height: 50px;
-    border: 2px solid #0b1f14;
-    outline: none;
-    font-size: 16.5px;
-    cursor: pointer;
-    border-radius: 8px;
-    padding: 0 12px;
-    margin: 12px auto;
-}
+    a {
+      color: var(--ng-green);
+      text-decoration: none;
+    }
 
-.phone {
-    max-width: 400px;
-    margin: 10px auto;
-}
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      outline: none;
+      -webkit-appearance: none;
+      appearance: none;
+    }
 
-.phone input,
-.phone select {
-    width: 100%;
-    height: 48px;
-    padding: 10px;
-    outline: none;
-    border: 2px solid #006633;
-    border-radius: 8px;
-    font-size: 14px;
-    font-weight: 600;
-    color: #0b1f14;
-    background: #f2fbf6;
-}
+    input,
+    select {
+      font-family: inherit;
+      font-size: 16px;
+    }
 
-#confirm {
-    width: 240px;
-    margin: 12px auto;
-}
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       UTILITY
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .container {
+      width: 100%;
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 0 12px;
+    }
 
-#loader,
-#info,
-#checking,
-#share,
-#claim {
-    display: none;
-}
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
 
-#loader,
-#checking {
-    text-align: center;
-}
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       TOP BANNER â€” full bleed, edge-to-edge
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .top-banner {
+      background: var(--ng-green);
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      display: block;
+      line-height: 0;
+    }
 
-.center {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
+    .top-banner .banner-inner {
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
+      display: block;
+      line-height: 0;
+    }
 
-.barr {
-    direction: ltr;
-    max-width: 400px;
-    margin: 10px auto;
-    box-sizing: border-box;
-}
+    .top-banner img {
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      min-height: 80px;
+      max-height: none;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
 
-.fill {
-    position: relative;
-    display: inline-block;
-    width: calc(100% - 100px);
-    height: 35px;
-    padding: 2px;
-    border: 2px solid #006633;
-    background: #f2fbf6;
-    border-radius: 6px 0 0 6px;
-    overflow: hidden;
-}
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       MARQUEE
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .marquee-wrap {
+      background: var(--ng-green-dark);
+      color: #fff;
+      padding: 6px 0;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+    }
 
-#fill2 {
-    background: #008751;
-    width: 0%;
-    height: 100%;
-    transition: width 0.4s ease;
-}
+    .marquee-wrap span {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 20s linear infinite;
+    }
 
-.percentage {
-    width: 100px;
-    float: right;
-    height: 35px;
-    font-size: 16px;
-    border: 2px solid #006633;
-    border-left: none;
-    background: #e8f8ef;
-    color: #006633;
-    font-weight: 800;
-    border-radius: 0 6px 6px 0;
-}
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
 
-.fg-loader {
-    text-align: center;
-    padding: 20px;
-    font-size: 1em;
-    color: #006633;
-    font-weight: 700;
-}
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       LIVE COUNTER
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .live-counter {
+      background: linear-gradient(135deg, var(--ng-green), var(--ng-green-dark));
+      color: #fff;
+      text-align: center;
+      padding: 14px 12px;
+    }
 
-.fg-gear {
-    font-size: 2em;
-    animation: fg-spin 1.8s linear infinite;
-    display: inline-block;
-    margin-right: 8px;
-}
+    .live-counter .label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      opacity: 0.85;
+      margin-bottom: 4px;
+    }
 
-@keyframes fg-spin {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
-}
+    .live-counter .count {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--ng-accent);
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+    }
 
-.fg-message {
-    display: none;
-    animation: fg-fadeIn 0.4s ease-in-out forwards;
-}
+    .live-counter .sub {
+      font-size: 12px;
+      opacity: 0.9;
+      margin-top: 2px;
+    }
 
-@keyframes fg-fadeIn {
-    from { opacity: 0; transform: translateY(4px); }
-    to { opacity: 1; transform: translateY(0); }
-}
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       ELECTION COUNTDOWN
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .election-box {
+      background: #fff;
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius);
+      padding: 12px 12px;
+      margin: 12px 0;
+      box-shadow: var(--shadow-sm);
+    }
 
-.notification {
-    display: none;
-    color: #ffffff;
-    font-weight: 800;
-    font-size: 13px;
-    padding: 8px 14px;
-    position: fixed;
-    top: 10px;
-    left: 10px;
-    max-width: calc(100vw - 20px);
-    background: #006633;
-    border: 2px solid #ffd700;
-    border-radius: 10px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
-    z-index: 1000;
-    animation: notifPop 0.35s ease;
-}
+    .election-box .title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ng-green);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      text-align: center;
+      margin-bottom: 8px;
+    }
 
-@keyframes notifPop {
-    from { opacity: 0; transform: translateY(-8px); }
-    to { opacity: 1; transform: translateY(0); }
-}
+    .election-timer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 4px;
+    }
 
-#offer-date {
-    font-size: 14px;
-    font-weight: 800;
-    color: #006633;
-    text-align: center;
-    text-transform: uppercase;
-    margin: 12px 0;
-}
+    .election-timer .box {
+      background: var(--ng-green-light);
+      color: var(--ng-green-dark);
+      min-width: 42px;
+      padding: 5px 3px;
+      border-radius: 7px;
+      text-align: center;
+    }
 
-/* COMMENT WIDGET */
-#flc-widget,
-#flc-widget * {
-    box-sizing: border-box;
-}
+    .election-timer .box span {
+      display: block;
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
 
-#flc-widget {
-    width: 100%;
-    max-width: 520px;
-    margin: 14px auto 0;
-    background: #f2fbf6;
-    border: 2px solid #006633;
-    border-radius: 14px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    color: #0b1f14;
-}
+    .election-timer .box small {
+      display: block;
+      font-size: 8px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      opacity: 0.7;
+      margin-top: 1px;
+    }
 
-#flcComments {
-    width: 100%;
-    overflow-x: hidden;
-    overflow-y: auto;
-    overflow-wrap: anywhere;
-    word-break: break-word;
-    height: min(52vh, 400px);
-    padding: 10px 12px;
-    -webkit-overflow-scrolling: touch;
-}
+    .election-timer .sep {
+      font-weight: 800;
+      color: var(--ng-green);
+      font-size: 16px;
+    }
 
-#flcComments .flc-comment-row {
-    width: 100%;
-    display: flex;
-    gap: 8px;
-    margin: 10px 0;
-    animation: flcPop 0.3s ease;
-}
+    .election-date {
+      text-align: center;
+      font-size: 10px;
+      color: var(--gray-500);
+      margin-top: 6px;
+      font-weight: 500;
+    }
 
-#flcComments .flc-bubble-col {
-    flex: 1 1 auto;
-    min-width: 0;
-}
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       MAIN CARD
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .main-card {
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      padding: 20px 16px;
+      margin-top: 12px;
+    }
 
-@keyframes flcPop {
-    from { opacity: 0; transform: translateY(6px); }
-    to { opacity: 1; transform: translateY(0); }
-}
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       STEP PANELS
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .step-panel {
+      display: none;
+    }
 
-#flc-widget input,
-#flc-widget button {
-    -webkit-tap-highlight-color: transparent;
-}
+    .step-panel.active {
+      display: block;
+    }
+
+    .step-title {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--gray-900);
+      margin-bottom: 4px;
+      line-height: 1.3;
+    }
+
+    .step-title .highlight {
+      color: var(--ng-green);
+    }
+
+    .step-sub {
+      font-size: 13.5px;
+      color: var(--gray-500);
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--gray-700);
+      margin-bottom: 5px;
+    }
+
+    .field-select,
+    .field-input {
+      width: 100%;
+      height: 50px;
+      padding: 0 14px;
+      font-size: 16px;
+      border: 2px solid var(--gray-200);
+      border-radius: 11px;
+      background: #fff;
+      color: var(--gray-900);
+      outline: none;
+      transition: border-color 0.2s;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .field-select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236b7280' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 36px;
+    }
+
+    .field-select:focus,
+    .field-input:focus {
+      border-color: var(--ng-green);
+    }
+
+    .field-group {
+      margin-bottom: 16px;
+    }
+
+    .btn-primary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 52px;
+      border-radius: 11px;
+      font-size: 16px;
+      font-weight: 700;
+      background: var(--ng-green);
+      color: #fff;
+      transition: background 0.2s, transform 0.1s;
+      letter-spacing: 0.2px;
+    }
+
+    .btn-primary:active {
+      background: var(--ng-green-dark);
+      transform: scale(0.98);
+    }
+
+    .btn-accent {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 52px;
+      border-radius: 11px;
+      font-size: 16px;
+      font-weight: 700;
+      background: var(--ng-accent);
+      color: var(--gray-900);
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .btn-accent:active {
+      background: var(--ng-accent-dark);
+      transform: scale(0.98);
+    }
+
+    .error-text {
+      display: none;
+      font-size: 12.5px;
+      color: var(--ng-red);
+      margin-top: 10px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       LOADER
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .loader-wrap {
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .loader-wrap .spin {
+      width: 44px;
+      height: 44px;
+      margin: 0 auto 14px;
+      border: 5px solid var(--gray-200);
+      border-top-color: var(--ng-green);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .loader-wrap .percent {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--ng-green);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .loader-wrap .hint {
+      font-size: 12.5px;
+      color: var(--gray-500);
+      margin-top: 4px;
+    }
+
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       PROGRESS BAR
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .progress-track {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 14px 0;
+    }
+
+    .progress-fill-wrap {
+      flex: 1;
+      height: 10px;
+      background: var(--gray-200);
+      border-radius: 99px;
+      overflow: hidden;
+      border: 2px solid var(--ng-green);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--ng-green);
+      border-radius: 99px;
+      transition: width 0.4s ease;
+    }
+
+    .progress-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ng-green);
+      min-width: 40px;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       SUCCESS / SHARE
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .success-icon {
+      font-size: 36px;
+      color: var(--ng-green);
+      text-align: center;
+      margin-bottom: 6px;
+    }
+
+    .success-title {
+      font-size: 19px;
+      font-weight: 800;
+      text-align: center;
+      color: var(--gray-900);
+      margin-bottom: 14px;
+    }
+
+    .share-list {
+      list-style: none;
+      margin: 14px 0;
+      padding: 0;
+    }
+
+    .share-list li {
+      display: flex;
+      gap: 9px;
+      align-items: flex-start;
+      font-size: 13.5px;
+      color: var(--gray-700);
+      margin-bottom: 11px;
+      line-height: 1.5;
+    }
+
+    .share-list .num {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--ng-green-light);
+      color: var(--ng-green);
+      font-weight: 700;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .account-highlight {
+      background: var(--ng-green-light);
+      border-radius: 11px;
+      padding: 12px 14px;
+      margin: 14px 0;
+      font-size: 12.5px;
+      color: var(--ng-green-dark);
+      font-weight: 600;
+      text-align: center;
+      border: 1px solid rgba(0, 135, 83, 0.15);
+    }
+
+    .account-highlight .acc-name {
+      display: block;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--gray-900);
+      margin-top: 3px;
+    }
+
+    /* Share progress counter */
+    .share-counter {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ng-green-dark);
+      margin: 10px 0 4px;
+    }
+
+    .share-counter .count-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--ng-green);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      box-shadow: 0 2px 8px rgba(0, 135, 83, 0.3);
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .share-counter .count-badge.bump {
+      animation: countBump 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    @keyframes countBump {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+      100% { transform: scale(1); }
+    }
+
+    .share-counter .count-badge.done {
+      background: var(--ng-accent);
+      color: var(--gray-900);
+    }
+
+    .share-counter .count-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gray-500);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       COMMENT WIDGET
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .comment-widget {
+      margin-top: 16px;
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .comment-stats {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 14px;
+      font-size: 12.5px;
+      color: var(--gray-500);
+    }
+
+    .comment-stats .left {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .comment-stats .like-icon {
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: #1b74e4;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comment-stats .like-icon svg {
+      width: 9px;
+      height: 9px;
+      fill: #fff;
+    }
+
+    .comment-stats .right {
+      display: flex;
+      gap: 10px;
+    }
+
+    .comment-actions-bar {
+      display: flex;
+      border-top: 1px solid var(--gray-200);
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .comment-actions-bar button {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 9px 0;
+      background: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gray-500);
+      transition: background 0.15s;
+    }
+
+    .comment-actions-bar button:active {
+      background: var(--gray-50);
+    }
+
+    .comment-actions-bar svg {
+      width: 17px;
+      height: 17px;
+      fill: currentColor;
+    }
+
+    .comment-list {
+      padding: 10px 12px;
+      max-height: 55vh;
+      max-height: 55dvh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      scroll-behavior: smooth;
+      overscroll-behavior: contain;
+    }
+
+    .comment-list::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .comment-list::-webkit-scrollbar-thumb {
+      background: var(--gray-300);
+      border-radius: 99px;
+    }
+
+    .comment-row {
+      display: flex;
+      gap: 7px;
+      margin: 9px 0;
+      animation: popIn 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.3);
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: translateY(6px) scale(0.94); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .avatar {
+      position: relative;
+      flex-shrink: 0;
+      border-radius: 50%;
+      overflow: hidden;
+      background: var(--gray-100);
+    }
+
+    .avatar .fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .avatar img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    .comment-bubble {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .bubble-inner {
+      background: var(--gray-100);
+      border-radius: 15px;
+      padding: 7px 11px 5px;
+      display: inline-block;
+      max-width: 100%;
+    }
+
+    .bubble-inner .name {
+      font-weight: 600;
+      font-size: 12.5px;
+      display: block;
+      margin-bottom: 1px;
+    }
+
+    .bubble-inner .text {
+      font-size: 13.5px;
+      line-height: 1.35;
+      color: var(--gray-900);
+      word-wrap: break-word;
+      overflow-wrap: anywhere;
+    }
+
+    .comment-meta {
+      display: inline-flex;
+      flex-wrap: nowrap;
+      white-space: nowrap;
+      gap: 7px;
+      align-items: center;
+      margin: 3px 0 0 9px;
+      font-size: 11.5px;
+      color: var(--gray-500);
+    }
+
+    .comment-meta button {
+      background: none;
+      padding: 0;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--gray-500);
+    }
+
+    .comment-meta button.liked {
+      color: #f33e58;
+    }
+
+    .replies-container {
+      margin-left: clamp(6px, 3vw, 14px);
+      padding-left: clamp(5px, 2.5vw, 12px);
+      border-left: 2px solid var(--gray-200);
+      margin-top: 5px;
+      display: none;
+    }
+
+    .typing-indicator {
+      min-height: 16px;
+      padding: 3px 14px 0;
+      font-size: 11.5px;
+      color: var(--gray-500);
+    }
+
+    .comment-composer {
+      padding: 9px 12px 11px;
+      border-top: 1px solid var(--gray-200);
+      background: #fff;
+    }
+
+    .composer-row {
+      display: flex;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .composer-row input[type="text"] {
+      flex: 1;
+      min-width: 0;
+      border: none;
+      background: var(--gray-100);
+      border-radius: 20px;
+      padding: 9px 14px;
+      font-size: 16px;
+      outline: none;
+      color: var(--gray-900);
+    }
+
+    .composer-row .icon-btn {
+      border: none;
+      background: var(--gray-100);
+      color: var(--gray-500);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .composer-row .send-btn {
+      border: none;
+      background: #1b74e4;
+      color: #fff;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .composer-row .send-btn svg {
+      width: 15px;
+      height: 15px;
+      fill: #fff;
+      transform: translateX(1px);
+    }
+
+    .attach-preview {
+      display: none;
+      margin: 7px 0 0 40px;
+      position: relative;
+      width: 80px;
+    }
+
+    .attach-preview img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 9px;
+      border: 1px solid var(--gray-200);
+    }
+
+    .attach-preview .remove {
+      position: absolute;
+      top: -6px;
+      right: -6px;
+      width: 21px;
+      height: 21px;
+      border-radius: 50%;
+      background: rgba(5, 5, 5, 0.8);
+      color: #fff;
+      border: 2px solid #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    /* Comment images */
+    .flc-comment-image {
+      margin-top: 5px;
+      border-radius: 11px;
+      overflow: hidden;
+      max-width: min(240px, 100%);
+      border: 1px solid var(--gray-200);
+      background: var(--gray-100);
+    }
+
+    .flc-comment-image img {
+      display: block;
+      width: 100%;
+      max-height: 200px;
+      object-fit: cover;
+    }
+
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       TOAST
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .toast {
+      display: none;
+      color: #1e3a2f;
+      font-weight: 700;
+      font-size: 12.5px;
+      padding: 8px 14px;
+      position: fixed;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: fit-content;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+      white-space: nowrap;
+      background: rgba(220, 245, 235, 0.97);
+      border-radius: 9px;
+      box-shadow: var(--shadow-lg);
+      z-index: 1000;
+      border: 1px solid rgba(0, 135, 83, 0.2);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       OFFER DATE
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .offer-date {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      color: #0420c2;
+      text-transform: uppercase;
+      margin-top: 16px;
+      padding: 6px;
+    }
+
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       FOOTER
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    .footer {
+      text-align: center;
+      padding: 20px 0 6px;
+      font-size: 11px;
+      color: var(--gray-500);
+    }
+
+    .footer .counter-widget {
+      margin-top: 6px;
+    }
+
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       RESPONSIVE TWEAKS
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    @media (min-width: 400px) {
+      .container { padding: 0 16px; }
+      .main-card { padding: 24px 20px; }
+      .step-title { font-size: 21px; }
+      .btn-primary, .btn-accent { height: 54px; font-size: 17px; }
+      .field-select, .field-input { height: 52px; }
+      .live-counter .count { font-size: 30px; }
+      .election-timer .box { min-width: 48px; padding: 6px 4px; }
+      .election-timer .box span { font-size: 20px; }
+      .comment-list { max-height: 60vh; max-height: 60dvh; }
+      .bubble-inner .text { font-size: 14.5px; }
+    }
+
+    @media (min-width: 560px) {
+      .comment-list { max-height: 440px; }
+    }
+
+    /* Very small screens */
+    @media (max-width: 340px) {
+      .election-timer .box { min-width: 34px; padding: 4px 2px; }
+      .election-timer .box span { font-size: 15px; }
+      .election-timer .box small { font-size: 7px; }
+      .election-timer .sep { font-size: 13px; }
+      .live-counter .count { font-size: 22px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       KEYFRAMES
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+    @keyframes flcHeartUp {
+      0% { opacity: 1; transform: translateY(0) scale(0.6); }
+      100% { opacity: 0; transform: translateY(-26px) scale(1.3); }
+    }
+    @keyframes flcBounce {
+      0%, 60%, 100% { transform: translateY(0); opacity: 0.5; }
+      30% { transform: translateY(-4px); opacity: 1; }
+    }
   </style>
+  <link rel="me" href="https://www.blogger.com/profile/02409015892618900771">
+  <meta name="google-adsense-platform-account" content="ca-host-pub-1556223355139109">
+  <meta name="google-adsense-platform-domain" content="blogspot.com">
   <link rel="me" href="https://www.blogger.com/profile/03102435999513703563">
   <meta name="google-adsense-platform-account" content="ca-host-pub-1556223355139109">
   <meta name="google-adsense-platform-domain" content="blogspot.com">
  </head>
  <body>
-  <div id="notification" class="notification"></div>
-  <div class="post">
-   <div id="intro">
-    <div class="fg-header-badge">
-     <span class="coat-tag">FEDERAL REPUBLIC OF NIGERIA • NERSI</span>
-     <h4>NERSI FG ₦50,000 RELIEF FUNDS</h4>
-     <p>National Emergency Relief and Stabilisation Intervention</p>
-    </div>
-    <div class="grant-highlight">
-     <div style="font-size:12px; font-weight:800; color:#0b1f14; text-transform:uppercase;">Approved Household Grant</div>
-     <div class="grant-amount">₦50,000</div>
-     <div style="font-size:12.5px; font-weight:600; color:#0b1f14; margin-top:4px;">Direct Mobile Wallet Disbursement • Zero Fees • Non-Repayable</div>
-    </div>
-    <p style="font-size:13px; font-weight:800; margin:8px 0 4px; color:#006633;">FG-Approved Disbursement Channels &amp; USSD Codes:</p>
-    <div class="provider-grid">
-     <div class="provider-card">
-      <span>OPay Mobile Money</span><span class="ussd-badge">Select </span>
-     </div>
-     <div class="provider-card">
-      <span>Moniepoint MFB</span><span class="ussd-badge">Select </span>
-     </div>
-     <div class="provider-card">
-      <span>ALAT by Wema Bank</span><span class="ussd-badge">Select</span>
-     </div>
-     <div class="provider-card">
-      <span>MoMo PSB</span><span class="ussd-badge">Select</span>
-     </div>
-     <div class="provider-card">
-      <span>NairaGram Wallet</span><span class="ussd-badge">Select </span>
-     </div>
-    </div>
-    <div class="notice-box">
-     <b>Official Notice:</b> NERSI is completely FREE (Helpline: <b>0700-022-2222</b>). Never share your wallet PIN, OTP, or BVN with anyone.
-    </div>
-    <p style="text-align:center; font-size:13.5px; font-weight:600;">Tap below to check your NERSI ₦50,000 beneficiary status and disbursement channel.</p>
-    <button id="go">GET CASH</button>
+  <!-- â”€â”€â”€ Notification Toast â”€â”€â”€ -->
+  <div id="notification" class="toast"></div>
+  <!-- â”€â”€â”€ Top Banner â€” FULL WIDTH, EDGE-TO-EDGE â”€â”€â”€ -->
+  <div class="top-banner">
+   <div class="banner-inner">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcgPQDJo3cDXVpBCZ1bvGiR-J5yBX7s4vb-FzcXIDLZbgrTot-54Y-_liJ6-7chkaKP9U1iwe3CthFeulXcqj8kbIo0YnqddlIwCbZ9hyphenhyphenAYWClmnB3SsIXDhyWeLtbXwQM6juYEC0Kfe-i43Qe3qSnSeObtq_OtRMOkPsalxAzBImQ04kH_2t8aWMgNi0/s1600/image.png" alt="FG NERSI">
    </div>
-   <div id="loader">
-    <div class="fg-loader">
-     <span class="fg-gear">🇳🇬</span> <span class="fg-message" id="fg-msg1">Connecting to NERSI Relief Portal...</span> <span class="fg-message" id="fg-msg2">Loading National Social Register records...</span> <span class="fg-message" id="fg-msg3">Preparing verification form...</span>
-    </div>
+  </div>
+  <!-- â”€â”€â”€ Marquee â”€â”€â”€ -->
+  <div class="marquee-wrap">
+   <span>🇳🇬 FG NERSI ₦50,000 BATCH C DISBURSEMENT PORTAL · OFFICIAL GOVERNMENT SUPPORT · APPLY NOW · 🇳🇬</span>
+  </div>
+  <!-- â”€â”€â”€ Live Counter â”€â”€â”€ -->
+  <div class="live-counter">
+   <div class="container">
+    <div class="label">Till Today</div>
+    <div class="count" id="liveCount">4,548</div>
+    <div class="sub">Nigerians have received ₦50,000</div>
    </div>
-   <div id="info">
-    <div class="phone">
-     <form onsubmit="return false;">
-      <div style="margin-bottom: 10px;">
-       <label for="provider" style="font-weight: 800; display: block; margin-bottom: 4px;">Select Approved Wallet Provider:</label> <select id="provider" name="provider"> <option value="OPay">OPay</option> <option value="Moniepoint">Moniepoint</option> <option value="ALAT by Wema (*945*23#)">ALAT by Wema</option> <option value="MoMo PSB (*671*0#)">MoMo PSB</option> <option value="NairaGram (*726*00#)">NairaGram</option> </select>
+  </div>
+  <!-- â”€â”€â”€ Main Content â”€â”€â”€ -->
+  <div class="container">
+   <!-- Election Countdown -->
+   <div class="election-box">
+    <div class="title">🇳🇬 Nigeria 2027 Election Countdown</div>
+    <div class="election-timer" id="electionTimer">
+     <div class="box">
+      <span id="ed">00</span><small>Days</small>
+     </div>
+     <span class="sep">:</span>
+     <div class="box">
+      <span id="eh">00</span><small>Hrs</small>
+     </div>
+     <span class="sep">:</span>
+     <div class="box">
+      <span id="em">00</span><small>Mins</small>
+     </div>
+     <span class="sep">:</span>
+     <div class="box">
+      <span id="es">00</span><small>Secs</small>
+     </div>
+    </div>
+    <div class="election-date">January 16, 2027</div>
+   </div>
+   <!-- â”€â”€â”€ Main Card â”€â”€â”€ -->
+   <div class="main-card">
+    <!-- Step 1: State Selection -->
+    <div id="stepIntro" class="step-panel active">
+     <div class="step-title">
+      FG NERSI <span class="highlight">₦50,000</span> Disbursement 🎉
+     </div>
+     <p class="step-sub">Please select your state below to check your eligibility for the FG NERSI ₦50,000 Cash Transfer.</p>
+     <div class="field-group">
+      <label for="stateSelect" class="field-label">Select Your State</label> <select id="stateSelect" class="field-select"> <option value="">— SELECT YOUR STATE —</option> <option>Abia</option><option>Adamawa</option><option>Akwa Ibom</option> <option>Anambra</option><option>Bauchi</option><option>Bayelsa</option> <option>Benue</option><option>Borno</option><option>Cross River</option> <option>Delta</option><option>Ebonyi</option><option>Edo</option> <option>Ekiti</option><option>Enugu</option><option>Gombe</option> <option>Imo</option><option>Jigawa</option><option>Kaduna</option> <option>Kano</option><option>Katsina</option><option>Kebbi</option> <option>Kogi</option><option>Kwara</option><option>Lagos</option> <option>Nasarawa</option><option>Niger</option><option>Ogun</option> <option>Ondo</option><option>Osun</option><option>Oyo</option> <option>Plateau</option><option>Rivers</option><option>Sokoto</option> <option>Taraba</option><option>Yobe</option><option>Zamfara</option> <option>FCT - Abuja</option> </select>
+     </div>
+     <button id="btnCheck" class="btn-primary">GET ₦50,000</button>
+    </div>
+    <!-- Step 2: Loading -->
+    <div id="stepLoader" class="step-panel">
+     <div class="loader-wrap">
+      <div class="spin"></div>
+      <div class="percent" id="loadPercent">0%</div>
+      <div class="hint">Checking eligibility…</div>
+     </div>
+    </div>
+    <!-- Step 3: Account Details -->
+    <div id="stepInfo" class="step-panel">
+     <div class="step-title">
+      Congratulations! You Are <span class="highlight">Eligible</span>
+     </div>
+     <p class="step-sub">Enter your account number and select your bank name to continue.</p>
+     <div class="field-group">
+      <label for="accountInput" class="field-label">Account Number</label> <input type="text" id="accountInput" class="field-input" placeholder="e.g. 0123456789" inputmode="numeric" maxlength="10" autocomplete="off">
+     </div>
+     <div class="field-group">
+      <label for="bankSelect" class="field-label">Bank Name</label> <select id="bankSelect" class="field-select"> <option value="">— SELECT YOUR BANK —</option> <option>Opay</option> <option>Moniepoint</option> <option>Alat by Wema</option> <option>NairaGram</option> <option>Momo PSB</option> <option>Others</option> </select>
+     </div>
+     <button id="btnSubmit" class="btn-primary">Submit</button>
+     <p id="formError" class="error-text">Please enter a valid account number (10 digits).</p>
+    </div>
+    <!-- Step 4: Checking -->
+    <div id="stepChecking" class="step-panel">
+     <p class="step-title" style="text-align:center;">Please wait a moment…</p>
+     <div class="progress-track">
+      <div class="progress-fill-wrap">
+       <div class="progress-fill" id="progressFill"></div>
       </div>
-      <div style="margin-bottom: 10px;">
-       <label for="name" style="font-weight: 800; display: block; margin-bottom: 4px;">Full Name (as on NIN):</label> <input type="text" id="name" name="name" placeholder="Enter your full name" required>
-      </div>
-      <div style="margin-bottom: 10px;">
-       <label for="number" style="font-weight: 800; display: block; margin-bottom: 4px;">Registered Phone Number:</label> <input type="number" id="number" name="number" placeholder="e.g. 08031234567" required>
-      </div>
-     </form>
-     <button id="confirm">VERIFY ELIGIBILITY</button>
-    </div>
-    <p class="error">Please enter your full name and a valid 11-digit Nigerian phone number</p>
-   </div>
-   <div id="checking">
-    <div class="fg-loader">
-     <div style="margin-bottom:6px;">Checking National Social Register &amp; NIN records...</div>
-     <span class="fg-gear">🇳🇬</span> <span class="fg-message" id="fg-msg2-1">Verifying beneficiary batch...</span> <span class="fg-message" id="fg-msg2-2">Matching approved payment channel...</span> <span class="fg-message" id="fg-msg2-3">Finalizing ₦50,000 relief reference...</span>
-    </div>
-   </div>
-   <div id="share">
-    <p class="tip">Status Checked! Reference ID: <span id="output"></span></p>
-    <p class="tip">BENEFICIARY: <span id="getname"></span> | PHONE: <span id="getname2"></span></p>
-    <p class="tip">CHANNEL: <span id="getprovider"></span> | GRANT: <b>₦50,000</b></p>
-    <p class="tip">Your ₦50,000 NERSI relief summary is ready. Share this official public notice with households in your community below.</p>
-    <h5 style="font-weight:800; margin-top:10px; color:#006633;">How to proceed:</h5>
-    <p class="tip">1. Share the NERSI ₦50,000 relief update to 5 groups or 15 contacts on WhatsApp.</p>
-    <p class="tip">2. Wait for the green progress bar to reach 100%.</p>
-    <p class="tip">3. Tap "View Disbursement Steps" to continue.</p>
-    <button id="whatsapp">SHARE NOTICE</button>
-    <div class="barr">
-     <div class="fill">
-      <div id="fill2"></div>
+      <div class="progress-label" id="progressLabel">0%</div>
      </div>
-     <div class="percentage center">
-      <span id="percentage2">0%</span>
-     </div>
+     <p style="text-align:center;font-size:12.5px;color:var(--gray-500);margin-top:6px;">Validating your account details</p>
     </div>
-    <div onclick="tipn()" class="fg-anim-btn" style="margin: 18px auto 0; padding: 14px 28px; width: fit-content; border-radius: 8px; text-align: center; font-weight: 800; cursor: pointer; border: 2px solid #0b1f14;">View Disbursement Steps</div>
-   </div>
-   <div id="claim">
-    <p class="done">✓</p>
-    <p class="title">Your NERSI FG ₦50,000 Relief Guide is Ready!</p>
-    <p class="tip" style="text-align:center;">Dial your provider USSD code from your registered phone or visit the official portal below.</p>
-    <button id="offer">WITHDRAW</button>
-    <div style="padding: 1rem 0.5rem; display: flex; flex-direction: column; gap: 12px; align-items: center;">
-     <a href="https://rm358.com/4/12053631" target="_blank" rel="noopener noreferrer" style="text-decoration: none; width: 100%; max-width: 420px;"> 
-      <div class="fg-anim-btn" style="display: flex; align-items: center; justify-content: center; width: 100%; padding: 15px 22px; border-radius: 10px; font-size: 16px; font-weight: 800; cursor: pointer; border: 2px solid #0b1f14;">CONTINUE TO ₦50,000 RELIEF GUIDE</div> 
+    <!-- Step 5: Share -->
+    <div id="stepShare" class="step-panel">
+     <div class="success-icon">✅</div>
+     <div class="success-title">Almost There!</div>
+     <div class="account-highlight">
+      Account Holder <span class="acc-name" id="displayName">—</span>
+     </div>
+     <p style="font-size:13.5px;color:var(--gray-700);margin-bottom:4px;line-height:1.55;">Your <strong>₦50,000</strong> cash is <span style="color:var(--ng-red);font-weight:700;">pending</span> because you have not completed the withdrawal process.</p>
+     <p style="font-size:13px;color:var(--gray-500);margin-bottom:14px;line-height:1.5;">Complete the process to receive your cash now.</p>
+     <p style="font-size:13.5px;font-weight:700;color:var(--gray-900);margin-bottom:9px;">How to proceed?</p>
+     <ul class="share-list">
+      <li><span class="num">1</span><span>Share with <strong>5 groups</strong> or <strong>15 friends</strong> on WhatsApp. You need to share <strong>10 times</strong> to complete verification.</span></li>
+      <li><span class="num">2</span><span>You will be redirected automatically to the <strong>Withdrawal</strong> page after the green verification bar is filled.</span></li>
+     </ul>
+     <!-- Share counter display -->
+     <div class="share-counter">
+      <span class="count-label">Shares</span> <span class="count-badge" id="shareCountBadge">0</span> <span class="count-label">/ 10</span>
+     </div>
+     <button id="btnShare" class="btn-primary" style="margin-bottom:14px;">SHARE ON WHATSAPP</button>
+     <div class="progress-track">
+      <div class="progress-fill-wrap">
+       <div class="progress-fill" id="shareFill"></div>
+      </div>
+      <div class="progress-label" id="shareLabel">0%</div>
+     </div>
+     <p id="shareHint" style="text-align:center;font-size:11.5px;color:var(--gray-500);margin-top:2px;">Tap SHARE 10 times to complete verification</p>
+    </div>
+    <!-- Step 6: Claim -->
+    <div id="stepClaim" class="step-panel">
+     <div class="success-icon"></div>
+     <div class="success-title">Verification Complete!</div>
+     <p style="text-align:center;font-size:13.5px;color:var(--gray-500);margin-bottom:18px;">Click the button below to withdraw your cash.</p>
+     <a href="https://rm358.com/4/12053631" target="_blank" rel="noopener noreferrer" style="display:block;margin-bottom:10px;"> 
+      <button class="btn-accent" style="width:100%;">WITHDRAW NOW</button> 
      </a>
+     <button id="btnContinue" class="btn-primary" style="background:var(--gray-100);color:var(--gray-700);">CONTINUE</button>
+    </div>
+    <!-- Offer Date -->
+    <p class="offer-date" id="offerDate"></p>
+   </div>
+   <!-- /.main-card -->
+   <!-- â”€â”€â”€ Comment Widget â”€â”€â”€ -->
+   <div id="commentWidget" class="comment-widget">
+    <div class="comment-stats">
+     <div class="left">
+      <span class="like-icon"> 
+       <svg viewBox="0 0 24 24">
+        <path d="M2 21h4V9H2v12zM22 10c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L12.17 1 6.59 6.59C6.22 6.95 6 7.45 6 8v11c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z" />
+       </svg> 
+      </span> <span id="totalLikes">341</span>
+     </div>
+     <div class="right">
+      <span><b id="commentCount">0</b> comments</span> <span id="shareCount">18 shares</span>
+     </div>
+    </div>
+    <div class="comment-actions-bar">
+     <button id="btnLikePost" type="button">
+      <svg viewBox="0 0 24 24">
+       <path d="M2 21h4V9H2v12zM22 10c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L12.17 1 6.59 6.59C6.22 6.95 6 7.45 6 8v11c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z" />
+      </svg>
+      Like
+     </button>
+     <button id="btnCommentPost" type="button">
+      <svg viewBox="0 0 24 24">
+       <path d="M20 2H4a2 2 0 00-2 2v18l4-4h14a2 2 0 002-2V4a2 2 0 00-2-2z" />
+      </svg>
+      Comment
+     </button>
+     <button id="btnSharePost" type="button">
+      <svg viewBox="0 0 24 24">
+       <path d="M14 9V5l7 7-7 7v-4.1c-5 0-8.5 1.6-11 5.1 1-5 4-10 11-11z" />
+      </svg>
+      Share
+     </button>
+    </div>
+    <div id="typingStatus" class="typing-indicator"></div>
+    <div id="commentList" class="comment-list"></div>
+    <div class="comment-composer">
+     <div class="composer-row">
+      <div id="userAvatar" class="avatar" style="width:32px;height:32px;cursor:pointer;" title="Set profile picture"></div>
+      <input type="file" id="profilePicInput" accept="image/*" class="visually-hidden">
+      <form id="composerForm" style="flex:1;display:flex;gap:7px;align-items:center;min-width:0;">
+       <input type="text" id="composerInput" placeholder="Write a comment…" autocomplete="off" maxlength="200">
+       <button type="button" id="attachBtn" class="icon-btn" aria-label="Add photo">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
+         <path d="M9 3l-1.8 2H4a2 2 0 00-2 2v11a2 2 0 002 2h16a2 2 0 002-2V7a2 2 0 00-2-2h-3.2L15 3H9zm3 15a5 5 0 110-10 5 5 0 010 10z" />
+        </svg>
+       </button>
+       <input type="file" id="fileInput" accept="image/*" class="visually-hidden">
+       <button type="submit" class="send-btn" aria-label="Send">
+        <svg viewBox="0 0 24 24">
+         <path d="M2 21l21-9L2 3v7l15 2-15 2z" />
+        </svg>
+       </button>
+      </form>
+     </div>
+     <div id="attachPreview" class="attach-preview">
+      <img id="attachImg" src="" alt="Attached image preview">
+      <div id="attachRemove" class="remove">✕</div>
+     </div>
     </div>
    </div>
-   <p id="offer-date"></p>
-   <!-- COMMENT SECTION -->
-   <div id="flc-widget">
-    <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 14px 8px;font-size:13px;font-weight:700;background:#006633;color:#ffffff;border-bottom:2px solid #0b1f14;">
-     <div style="display:flex;align-items:center;gap:6px;">
-      <span id="flcLikeTotal">1,248</span> <span>reactions</span>
-     </div>
-     <div style="display:flex;gap:12px;">
-      <span><b id="flcCommentCount">0</b> comments</span> <span id="flcShareCount">92 shares</span>
-     </div>
-    </div>
-    <div style="display:flex;border-bottom:2px solid #006633;">
-     <button type="button" id="flcPostLikeBtn" style="flex:1;margin:0;height:auto;border-radius:0;border:none;border-right:1px solid #ffffff;padding:9px 0;font-size:13.5px;">Like</button>
-     <button type="button" id="flcPostCommentBtn" style="flex:1;margin:0;height:auto;border-radius:0;border:none;border-right:1px solid #ffffff;padding:9px 0;font-size:13.5px;">Comment</button>
-     <button type="button" id="flcPostShareBtn" style="flex:1;margin:0;height:auto;border-radius:0;border:none;padding:9px 0;font-size:13.5px;">Share</button>
-    </div>
-    <div id="flcTypingStatus" style="min-height:20px;padding:4px 14px 0;font-size:12px;font-weight:700;color:#006633;"></div>
-    <div id="flcComments"></div>
-    <div style="padding:10px 12px;border-top:2px solid #006633;background:#e8f8ef;">
-     <form id="flcComposerForm" style="display:flex;gap:8px;align-items:center;">
-      <input id="flcComposerInput" type="text" placeholder="Write a comment…" autocomplete="off" maxlength="200" style="flex:1;min-width:0;border:2px solid #006633;background:#ffffff;border-radius:20px;padding:8px 14px;font-size:15px;font-weight:600;color:#0b1f14;outline:none;">
-      <button type="submit" aria-label="Send" style="width:44px;height:40px;margin:0;border-radius:50%;font-size:15px;padding:0;">➤</button>
-     </form>
+   <!-- â”€â”€â”€ Footer â”€â”€â”€ -->
+   <div class="footer">
+    <div>© FG NERSI Batch C · Official Support Programme</div>
+    <div class="counter-widget">
+     <script type="text/javascript" src="//widget.supercounters.com/ssl/online_i.js"></script>
+     <script type="text/javascript">sc_online_i(1742794, "#ffffff", "#ffffff");</script>
     </div>
    </div>
   </div>
-  <script src="https://code.jquery.com/jquery-latest.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <!-- /.container -->
+  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+       JAVASCRIPT
+       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
   <script>
-function tipn() {
-    Swal.fire({
-        icon: 'info',
-        title: 'Almost there...',
-        text: 'Share this NERSI FG ₦50,000 relief notice on WhatsApp until the green progress bar reaches 100%.'
-    });
-}
-
-(function updateOfferDate() {
-    const target = new Date();
-    target.setDate(target.getDate() + 2);
-    const day = target.getDate();
-    const month = target.toLocaleString('en-GB', { month: 'long' });
-    let suffix = 'th';
-    if (day % 100 < 11 || day % 100 > 13) {
-        if (day % 10 === 1) suffix = 'st';
-        else if (day % 10 === 2) suffix = 'nd';
-        else if (day % 10 === 3) suffix = 'rd';
+    // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+    // COOKIE HELPERS â€” 24-hour persistence
+    // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+    function setCookie24h(name, value) {
+      var d = new Date();
+      d.setTime(d.getTime() + (24 * 60 * 60 * 1000));
+      document.cookie = name + "=" + encodeURIComponent(value) + ";expires=" + d.toUTCString() + ";path=/;SameSite=Lax";
     }
-    document.getElementById('offer-date').textContent = `Current Batch Window: ${day}${suffix} ${month}`;
-})();
-
-(function generateRandom() {
-    const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-    let code = 'NERSI-NG-';
-    for (let i = 0; i < 5; i++) code += chars.charAt(Math.floor(Math.random() * chars.length));
-    const el = document.getElementById('output');
-    if (el) el.textContent = code;
-})();
-
-function cycleMessages(ids) {
-    const els = ids.map(id => document.getElementById(id));
-    let idx = 0;
-    function show() {
-        els.forEach((el, i) => { if (el) el.style.display = i === idx ? 'inline' : 'none'; });
-        idx = (idx + 1) % els.length;
+    function getCookie24h(name) {
+      var match = document.cookie.match(new RegExp("(^| )" + name + "=([^;]*)"));
+      return match ? decodeURIComponent(match[2]) : null;
     }
-    show();
-    setInterval(show, 2200);
-}
-cycleMessages(['fg-msg1', 'fg-msg2', 'fg-msg3']);
-cycleMessages(['fg-msg2-1', 'fg-msg2-2', 'fg-msg2-3']);
-
-const notifications = [
-    "₦50,000 NERSI Grant credited via OPay for Chinedu Okafor (Enugu)",
-    "₦50,000 NERSI Grant credited via Moniepoint for Amina Yusuf (Kano)",
-    "₦50,000 NERSI Grant credited via ALAT for Tunde Adeyemi (Oyo)",
-    "₦50,000 NERSI Grant credited via MoMo PSB for Ngozi Eze (Rivers)",
-    "₦50,000 NERSI Grant credited via NairaGram for Ibrahim Musa (Kaduna)"
-];
-setInterval(() => {
-    const n = document.getElementById('notification');
-    n.textContent = notifications[Math.floor(Math.random() * notifications.length)];
-    n.style.display = 'block';
-    setTimeout(() => { n.style.display = 'none'; }, 3200);
-}, 6000);
-
-$("#go").click(function () {
-    $("#intro").fadeOut(0);
-    $("#loader").fadeIn(350);
-    setTimeout(() => {
-        $("#loader").fadeOut(0);
-        $("#info").fadeIn(350);
-    }, 1800);
-});
-
-$("#confirm").click(function (e) {
-    e.preventDefault();
-    const userName = $("#name").val().trim();
-    const userNumber = $("#number").val().trim();
-    const userProvider = $("#provider").val();
-    if (userName.length < 2 || userNumber.length < 10) {
-        $(".error").fadeIn(250);
-        return;
-    }
-    $(".error").hide();
-    $("#info").fadeOut(0);
-    $("#checking").fadeIn(350);
-    setTimeout(() => {
-        $("#checking").fadeOut(0);
-        $("#share").fadeIn(500);
-        $("#getname").text(userName);
-        $("#getname2").text(userNumber);
-        $("#getprovider").text(userProvider);
-    }, 2000);
-});
-
-$("#name, #number").on("input focus", function () {
-    $(".error").fadeOut(200);
-});
-
-(function () {
-    const text = "Do you have Opay, Moniepoint Or Momo PSB%0A%0AIf yes, You are Eligible to Get FG NERSI ₦50,000 Cash Transfer for Batch B%0A%0AGET CASH HERE👇%0Ahttps://linkfly.bid/NERSI-FG%0A%0AENDING SOON%0A";
-    const shareUrl = "whatsapp://send?text=" + text;
-    const offerUrl = "https://rm358.com/4/12053631";
-    const storageKey = "ng_nersi_relief_progress";
-    let width = Number(localStorage.getItem(storageKey)) || 0;
-
-    if (width > 0) {
-        $("#intro").fadeOut(0);
-        $("#share").fadeIn(0);
-        $("#fill2").css("width", width + "%");
-        $("#percentage2").text(width + "%");
+    function deleteCookie24h(name) {
+      document.cookie = name + "=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;";
     }
 
-    $("#whatsapp").click(function () {
-        window.location.href = shareUrl;
-        if (width === 0) width = 50;
-        else if (width === 50) { alert("Share with different WhatsApp contacts or groups to continue."); width = 70; }
-        else if (width === 70) { alert("Share with different WhatsApp contacts or groups to continue."); width = 85; }
-        else if (width === 85) width = 95;
-        else {
-            $("#share").fadeOut(0);
-            $("#claim").fadeIn(500);
-            return;
+    // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+    // 1. STATE & UI FLOW
+    // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+    (function () {
+      const panels = {
+        intro: document.getElementById('stepIntro'),
+        loader: document.getElementById('stepLoader'),
+        info: document.getElementById('stepInfo'),
+        checking: document.getElementById('stepChecking'),
+        share: document.getElementById('stepShare'),
+        claim: document.getElementById('stepClaim')
+      };
+      const stateSelect = document.getElementById('stateSelect');
+      const btnCheck = document.getElementById('btnCheck');
+      const loadPercent = document.getElementById('loadPercent');
+      const accountInput = document.getElementById('accountInput');
+      const bankSelect = document.getElementById('bankSelect');
+      const btnSubmit = document.getElementById('btnSubmit');
+      const formError = document.getElementById('formError');
+      const progressFill = document.getElementById('progressFill');
+      const progressLabel = document.getElementById('progressLabel');
+      const shareFill = document.getElementById('shareFill');
+      const shareLabel = document.getElementById('shareLabel');
+      const displayName = document.getElementById('displayName');
+      const btnShare = document.getElementById('btnShare');
+      const btnContinue = document.getElementById('btnContinue');
+      const shareCountBadge = document.getElementById('shareCountBadge');
+      const shareHint = document.getElementById('shareHint');
+
+      const TOTAL_SHARES_REQUIRED = 10;
+      let shareCount = 0;
+
+      function showPanel(name) {
+        Object.values(panels).forEach(p => p.classList.remove('active'));
+        if (panels[name]) panels[name].classList.add('active');
+      }
+
+      // â”€â”€ COOKIE: save / restore UI state â”€â”€
+      function saveProgress(panel, extra) {
+        var data = { panel: panel, shareCount: shareCount, acc: displayName.textContent };
+        if (extra) { for (var k in extra) data[k] = extra[k]; }
+        setCookie24h('nersi_progress', JSON.stringify(data));
+      }
+
+      function restoreProgress() {
+        var raw = getCookie24h('nersi_progress');
+        if (!raw) return false;
+        try {
+          var data = JSON.parse(raw);
+          if (!data || !data.panel) return false;
+
+          // Restore share counter
+          if (typeof data.shareCount === 'number') {
+            shareCount = data.shareCount;
+          }
+
+          // Restore account display name
+          if (data.acc && data.acc !== '\u2014') {
+            displayName.textContent = data.acc;
+          }
+
+          // Restore the appropriate panel
+          if (data.panel === 'share') {
+            updateShareUI();
+            showPanel('share');
+            return true;
+          } else if (data.panel === 'claim') {
+            showPanel('claim');
+            return true;
+          } else if (data.panel === 'info') {
+            showPanel('info');
+            return true;
+          } else if (data.panel === 'checking') {
+            // Checking is transient â€” go back to info so user can resubmit
+            showPanel('info');
+            return true;
+          }
+        } catch (e) { /* corrupt cookie â€” ignore */ }
+        return false;
+      }
+
+      function updateShareUI() {
+        const pct = Math.min(100, Math.round((shareCount / TOTAL_SHARES_REQUIRED) * 100));
+        shareFill.style.width = pct + '%';
+        shareLabel.textContent = pct + '%';
+        shareCountBadge.textContent = shareCount;
+
+        // bump animation
+        shareCountBadge.classList.remove('bump');
+        void shareCountBadge.offsetWidth;
+        shareCountBadge.classList.add('bump');
+
+        if (shareCount >= TOTAL_SHARES_REQUIRED) {
+          shareCountBadge.classList.add('done');
+          shareHint.textContent = '\u2705 Verification complete! Redirecting\u2026';
+          shareHint.style.color = 'var(--ng-green)';
+          saveProgress('claim');
+          setTimeout(function () {
+            showPanel('claim');
+          }, 800);
+        } else {
+          shareCountBadge.classList.remove('done');
+          const remaining = TOTAL_SHARES_REQUIRED - shareCount;
+          shareHint.textContent = `Tap SHARE ${remaining} more time${remaining === 1 ? '' : 's'} to complete verification`;
+          shareHint.style.color = 'var(--gray-500)';
+          saveProgress('share');
         }
-        localStorage.setItem(storageKey, width);
-        setTimeout(() => {
-            $("#fill2").css("width", width + "%");
-            $("#percentage2").text(width + "%");
-        }, 1200);
-    });
+      }
 
-    $("#offer").click(function () {
-        window.open(offerUrl, "_blank", "noopener,noreferrer");
-    });
-})();
+      // â”€â”€ Step 1: Check eligibility â”€â”€
+      btnCheck.addEventListener('click', function () {
+        if (!stateSelect.value) {
+          stateSelect.style.borderColor = 'var(--ng-red)';
+          stateSelect.focus();
+          setTimeout(() => { stateSelect.style.borderColor = ''; }, 2000);
+          return;
+        }
+        setCookie24h('nersi_state', stateSelect.value);
+        showPanel('loader');
+        let i = 0;
+        const interval = setInterval(function () {
+          i += 1;
+          loadPercent.textContent = i + '%';
+          if (i >= 100) {
+            clearInterval(interval);
+            setTimeout(() => {
+              showPanel('info');
+              saveProgress('info');
+            }, 300);
+          }
+        }, 35);
+      });
 
-(function () {
-    const names = ["Chinedu Okafor", "Amina Yusuf", "Tunde Adeyemi", "Ngozi Eze", "Ibrahim Musa", "Fatima Bello"];
-    const comments = [
-        "Got the official Site here shared and clicked to accept my ₦50,000 NERSI grant!",
-        "My mother received hers through Moniepoint yesterday. Zero charges!",
-        "Remember: NERSI is free, nobody should ask for your PIN or OTP.",
-        "Checked with this site  and saw the confirmation message. God bless Nigeria."
-    ];
-    const commentsEl = document.getElementById('flcComments');
-    const countEl = document.getElementById('flcCommentCount');
-    const typingEl = document.getElementById('flcTypingStatus');
-    let count = 0;
+      // â”€â”€ Step 2: Submit account details â”€â”€
+      btnSubmit.addEventListener('click', function () {
+        const acc = accountInput.value.trim();
+        const bank = bankSelect.value;
 
-    function addComment(name, text) {
+        if (!/^\d{10}$/.test(acc)) {
+          formError.textContent = 'Please enter a valid 10-digit account number.';
+          formError.style.display = 'block';
+          accountInput.style.borderColor = 'var(--ng-red)';
+          accountInput.focus();
+          setTimeout(() => { accountInput.style.borderColor = ''; }, 2000);
+          return;
+        }
+        if (!bank) {
+          formError.textContent = 'Please select your bank.';
+          formError.style.display = 'block';
+          bankSelect.style.borderColor = 'var(--ng-red)';
+          bankSelect.focus();
+          setTimeout(() => { bankSelect.style.borderColor = ''; }, 2000);
+          return;
+        }
+
+        // Persist bank/account for convenience
+        setCookie24h('nersi_bank', bank);
+
+        formError.style.display = 'none';
+        showPanel('checking');
+
+        let p = 0;
+        const interval = setInterval(function () {
+          p += 1;
+          progressFill.style.width = p + '%';
+          progressLabel.textContent = p + '%';
+          if (p === 45) {
+            clearInterval(interval);
+            setTimeout(function () {
+              const interval2 = setInterval(function () {
+                p += 1;
+                progressFill.style.width = p + '%';
+                progressLabel.textContent = p + '%';
+                if (p >= 100) {
+                  clearInterval(interval2);
+                  setTimeout(function () {
+                    const masked = '\u2022\u2022\u2022\u2022 ' + acc.slice(-4);
+                    displayName.textContent = masked;
+                    shareCount = 0;
+                    updateShareUI();
+                    showPanel('share');
+                    saveProgress('share', { acc: masked });
+                  }, 400);
+                }
+              }, 35);
+            }, 700);
+          }
+        }, 35);
+      });
+
+      accountInput.addEventListener('focus', () => { formError.style.display = 'none'; });
+      bankSelect.addEventListener('focus', () => { formError.style.display = 'none'; });
+
+      // â”€â”€ Step 3: Share on WhatsApp (10 times) â”€â”€
+      btnShare.addEventListener('click', function () {
+        if (shareCount >= TOTAL_SHARES_REQUIRED) return;
+
+        const text = encodeURIComponent(
+          "*Do you have Opay, Moniepoint Or Momo PSB* *If yes, You are Eligible to Get FG NERSI \u20A650,000 Cash Transfer for Batch C* *GET CASH HERE*  https://linkfly.bid/NERSI-FG  *ENDING SOON*"
+        );
+        window.open('whatsapp://send?text=' + text, '_blank');
+
+        shareCount++;
+        updateShareUI();
+      });
+
+      // â”€â”€ Step 4: Continue â”€â”€
+      btnContinue.addEventListener('click', function () {
+        deleteCookie24h('nersi_progress');
+        deleteCookie24h('nersi_state');
+        deleteCookie24h('nersi_bank');
+        window.open('https://rm358.com/4/12053631', '_blank');
+      });
+
+      // â”€â”€ COOKIE: restore saved progress on page load â”€â”€
+      (function initRestore() {
+        // Pre-fill state if saved
+        var savedState = getCookie24h('nersi_state');
+        if (savedState) { stateSelect.value = savedState; }
+
+        // Pre-fill bank if saved
+        var savedBank = getCookie24h('nersi_bank');
+        if (savedBank) { bankSelect.value = savedBank; }
+
+        // Restore the correct panel
+        restoreProgress();
+      })();
+
+      // â”€â”€ Election Countdown â”€â”€
+      const electionDate = new Date('2027-01-16T00:00:00+01:00').getTime();
+      function updateCountdown() {
+        const now = Date.now();
+        const distance = electionDate - now;
+        if (distance <= 0) {
+          document.getElementById('electionTimer').innerHTML = '<strong>IT\'S ELECTION DAY!</strong>';
+          return;
+        }
+        const days = Math.floor(distance / 86400000);
+        const hours = Math.floor((distance % 86400000) / 3600000);
+        const mins = Math.floor((distance % 3600000) / 60000);
+        const secs = Math.floor((distance % 60000) / 1000);
+        document.getElementById('ed').textContent = String(days).padStart(2, '0');
+        document.getElementById('eh').textContent = String(hours).padStart(2, '0');
+        document.getElementById('em').textContent = String(mins).padStart(2, '0');
+        document.getElementById('es').textContent = String(secs).padStart(2, '0');
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // â”€â”€ Live Counter â”€â”€
+      let liveCount = 4548;
+      setInterval(function () {
+        liveCount += Math.floor(Math.random() * 6) + 1;
+        document.getElementById('liveCount').textContent = liveCount.toLocaleString();
+      }, 4000);
+
+      // â”€â”€ Offer Date â”€â”€
+      (function () {
+        const d = new Date();
+        d.setDate(d.getDate() + 2);
+        const day = d.getDate();
+        const month = d.toLocaleString('en-GB', { month: 'long' });
+        let suffix = 'th';
+        if (day % 100 < 11 || day % 100 > 13) {
+          if (day % 10 === 1) suffix = 'st';
+          else if (day % 10 === 2) suffix = 'nd';
+          else if (day % 10 === 3) suffix = 'rd';
+        }
+        document.getElementById('offerDate').textContent = 'Ending ' + day + suffix + ' ' + month;
+      })();
+    })();
+
+    // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+    // 2. COMMENT WIDGET
+    // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+    (function () {
+      const NAMES = [
+        'Chinedu Okafor', 'Aisha Bello', 'Oluwaseun Adeyemi', 'Emeka Nwosu',
+        'Fatima Usman', 'Ibrahim Musa', 'Blessing Eze', 'David Ojo',
+        'Blessing Johnson', 'Abdul Sani', 'Esther Okon', 'Samuel Adewale',
+        'Ngozi Obi', 'Tunde Adebayo', 'Zainab Garba', 'Precious Sunday',
+        'Amaka Okonkwo', 'Yusuf Lawal', 'Chioma Nnamdi', 'Bola Adeyinka',
+        'Grace Etim', 'Kunle Bakare', 'Halima Abubakar', 'Ifeanyi Eze'
+      ];
+      const COLORS = [
+        '#F87171', '#FBBF24', '#34D399', '#60A5FA', '#A78BFA', '#F472B6',
+        '#38BDF8', '#FB923C', '#4ADE80', '#C084FC', '#F97316', '#2DD4BF',
+        '#EC4899', '#10B981', '#8B5CF6', '#EF4444'
+      ];
+      const TOP_COMMENTS = [
+        'I just received my \u20A650,000 NERSI funds! Thank you Federal Government \u2764\uFE0F',
+        'Just completed my NERSI application. Hoping to get the \u20A650,000 instant credit \uD83D\uDE4F',
+        'My brother received his \u20A650,000 NERSI funds yesterday. This is real!',
+        'Who else is applying for the \u20A650,000 NERSI funds \uD83D\uDD25',
+        'I received my NERSI alert this morning. Thanks for this initiative!',
+        'Congratulations to the Federal Government. Such a beautiful way to support Nigerians \uD83C\uDF89',
+        'I have shared with all my WhatsApp groups. Waiting for approval now.',
+        'I got my \u20A650,000 NERSI funds. God bless the Federal Government!',
+        'This NERSI fund is making so many Nigerians smile. \u2764\uFE0F',
+        'Just finished my NERSI verification. Fingers crossed \uD83E\uDD1E',
+        'My friend received \u20A650,000 today. I hope I\'m next!',
+        'Thank you Federal Government for always supporting Nigerians across the country.',
+        'I can\'t believe this is happening. Applied for NERSI successfully!',
+        'Can bank customers apply too? I just submitted my NERSI application.',
+        'Good luck everyone! Hope we all get our \u20A650,000 NERSI funds.',
+        'Received my alert 20 minutes ago. NERSI is real! \uD83D\uDCAF',
+        'This is the best thing that has happened to Nigeria this year \uD83C\uDDF3\uD83C\uDDEC',
+        'I was skeptical at first but I just got paid. Thank you FG!',
+        'My mother just received hers. God bless Nigeria \uD83D\uDE4F',
+        'Processing took less than 2 minutes. Very impressed!',
+        'To everyone still waiting, it will come through. Be patient.',
+        'NERSI Batch C is moving fast. Don\'t miss out!',
+        'I\'ve told all my friends to apply. This is too good to be true.',
+        'Finally something that actually helps the common man. Kudos FG!'
+      ];
+      const REPLIES = [
+        'Congratulations! I just got my \u20A650,000 NERSI funds too. \uD83C\uDF89',
+        'Yes, it\'s available for every Nigerian with a valid bank account and NIN.',
+        'I received my NERSI funds after completing the verification.',
+        'Same here! Wishing everyone good luck \uD83D\uDE4F',
+        'I got my \u20A650,000 NERSI alert yesterday.',
+        'I hope I get my \u20A650,000 NERSI funds \uD83E\uDD1E',
+        'Thanks for confirming. I\'m applying now.',
+        'I just shared to my WhatsApp groups too \uD83D\uDE0A',
+        'Congratulations to the Federal Government \u2764\uFE0F',
+        'This is one of the best government support programmes this year.',
+        'Can\'t wait to receive my NERSI funds. Good luck everyone! \uD83D\uDD25',
+        'I can confirm this is 100% real. Got mine this morning.',
+        'Make sure your NIN is linked to your bank account.',
+        'My sister just got hers too. It\'s legit!',
+        'Keep sharing, the verification bar needs to fill up.'
+      ];
+
+      const COMMENT_IMAGES = [
+        'https://nersi.offerkash.com/ccc1.jpg',
+        'https://nersi.offerkash.com/ccc2.jpg',
+        'https://nersi.offerkash.com/ccc3.jpg',
+        'https://nersi.offerkash.com/ccc4.jpg',
+        'https://nersi.offerkash.com/ccc5.jpg',
+        'https://nersi.offerkash.com/ccc6.jpg',
+        'https://nersi.offerkash.com/ccc7.jpg',
+        'https://nersi.offerkash.com/ccc8.jpg',
+        'https://nersi.offerkash.com/ccc9.jpg',
+        'https://nersi.offerkash.com/ccc10.jpg',
+        'https://nersi.offerkash.comcccIMG_5799.jpg',
+        'https://nersi.offerkash.com/ccc1.jpg',
+        'https://nersi.offerkash.com/ccc2.jpg',
+        'https://nersi.offerkash.com/ccc3.jpg',
+        'https://nersi.offerkash.com/ccc4.jpg',
+        'https://nersi.offerkash.com/ccc5.jpg',
+        'https://nersi.offerkash.com/ccc6.jpg',
+        'https://nersi.offerkash.com/ccc7.jpg',
+        'https://nersi.offerkash.com/ccc8.jpg',
+        'https://nersi.offerkash.com/ccc9.jpg'
+      ];
+
+      const PHOTO_ICON_SVG = '<svg viewBox="0 0 24 24" width="24" height="24" style="fill:#9AA0A6;"><path d="M21 19V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>';
+
+      const listEl = document.getElementById('commentList');
+      const countEl = document.getElementById('commentCount');
+      const typingEl = document.getElementById('typingStatus');
+      const formEl = document.getElementById('composerForm');
+      const inputEl = document.getElementById('composerInput');
+      const attachBtn = document.getElementById('attachBtn');
+      const fileInput = document.getElementById('fileInput');
+      const attachPreview = document.getElementById('attachPreview');
+      const attachImg = document.getElementById('attachImg');
+      const attachRemove = document.getElementById('attachRemove');
+      const userAvatar = document.getElementById('userAvatar');
+      const profilePicInput = document.getElementById('profilePicInput');
+
+      let commentCount = 0;
+      let commentStore = [];
+      let idSeq = 1;
+      let userProfilePic = null;
+      let pendingImage = null;
+
+      function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+      function initials(name) {
+        return name.split(' ').map(w => w[0]).slice(0, 2).join('').toUpperCase();
+      }
+      function colorFor(name) {
+        let h = 0;
+        for (let i = 0; i < name.length; i++) h = name.charCodeAt(i) + ((h << 5) - h);
+        return COLORS[Math.abs(h) % COLORS.length];
+      }
+      function slug(name) {
+        return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+      }
+      function isNearTop() { return listEl.scrollTop < 80; }
+      function scrollToTop() { listEl.scrollTop = 0; }
+      function bumpCount() {
+        commentCount++;
+        countEl.textContent = commentCount;
+      }
+
+      function buildAvatar(container, name, imgPath, size) {
+        container.innerHTML = '';
+        container.style.width = size + 'px';
+        container.style.height = size + 'px';
+
+        const fallback = document.createElement('div');
+        fallback.className = 'fallback';
+        fallback.style.cssText = `position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:${Math.round(size * 0.38)}px;background:${colorFor(name)};`;
+        fallback.textContent = initials(name);
+
+        const img = document.createElement('img');
+        img.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none;';
+        img.alt = name;
+        img.src = imgPath;
+        img.onload = () => { img.style.display = 'block'; };
+        img.onerror = () => { img.style.display = 'none'; };
+
+        container.appendChild(fallback);
+        container.appendChild(img);
+      }
+
+      function createAvatarEl(name, size) {
+        const wrap = document.createElement('div');
+        wrap.className = 'avatar';
+        wrap.style.cssText = `position:relative;width:${size}px;height:${size}px;border-radius:50%;flex-shrink:0;overflow:hidden;background:#fff;`;
+        const path = (name === 'You' && userProfilePic) ? userProfilePic : `images/avatar-${slug(name)}.png`;
+        buildAvatar(wrap, name, path, size);
+        return wrap;
+      }
+
+      buildAvatar(userAvatar, 'You', 'images/you.jpg', 32);
+      userAvatar.addEventListener('click', () => profilePicInput.click());
+      profilePicInput.addEventListener('change', () => {
+        const file = profilePicInput.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          userProfilePic = e.target.result;
+          buildAvatar(userAvatar, 'You', userProfilePic, 32);
+        };
+        reader.readAsDataURL(file);
+      });
+
+      function createCommentImage(path) {
+        const wrap = document.createElement('div');
+        wrap.className = 'flc-comment-image';
+        const img = document.createElement('img');
+        img.alt = 'Comment image';
+        img.loading = 'lazy';
+        img.src = path;
+        img.onerror = () => {
+          wrap.style.cssText = 'margin-top:5px;border-radius:11px;overflow:hidden;max-width:min(240px,100%);border:1px solid #e5e7eb;background:#f3f4f6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:18px 10px;';
+          wrap.innerHTML = PHOTO_ICON_SVG + `<span style="font-size:10px;color:#9ca3af;text-align:center;word-break:break-all;">Image</span>`;
+        };
+        wrap.appendChild(img);
+        return wrap;
+      }
+
+      function createCommentImageFromDataUrl(dataUrl) {
+        const wrap = document.createElement('div');
+        wrap.className = 'flc-comment-image';
+        const img = document.createElement('img');
+        img.alt = 'Attached image';
+        img.src = dataUrl;
+        wrap.appendChild(img);
+        return wrap;
+      }
+
+      function likeBurst(wrapEl) {
+        const heart = document.createElement('span');
+        heart.style.cssText = 'position:absolute;left:2px;top:-4px;pointer-events:none;font-size:14px;animation:flcHeartUp .7s ease forwards;';
+        heart.textContent = '\u2764\uFE0F';
+        wrapEl.appendChild(heart);
+        setTimeout(() => heart.remove(), 700);
+      }
+
+      function makeActions(isReply, likeSeed) {
+        const wrap = document.createElement('div');
+        wrap.className = 'comment-meta';
+        let liked = false;
+        let count = likeSeed;
+
+        const likeWrap = document.createElement('span');
+        likeWrap.style.cssText = 'position:relative;display:inline-flex;';
+        const likeBtn = document.createElement('button');
+        likeBtn.type = 'button';
+        likeBtn.textContent = 'Like';
+        likeBtn.style.cssText = 'background:none;padding:4px 2px;margin:-4px -2px;font-size:11.5px;font-weight:600;color:#6b7280;cursor:pointer;';
+        likeWrap.appendChild(likeBtn);
+        likeBtn.addEventListener('click', () => {
+          liked = !liked;
+          count += liked ? 1 : -1;
+          likeBtn.style.color = liked ? '#F33E58' : '#6b7280';
+          countSpan.textContent = count > 0 ? count : '';
+          if (liked) likeBurst(likeWrap);
+        });
+
+        const countSpan = document.createElement('span');
+        countSpan.style.cssText = 'font-weight:400;color:#6b7280;';
+        countSpan.textContent = count > 0 ? count : '';
+
+        const replyBtn = document.createElement('button');
+        replyBtn.type = 'button';
+        replyBtn.textContent = 'Reply';
+        replyBtn.style.cssText = 'background:none;padding:4px 2px;margin:-4px -2px;font-size:11.5px;font-weight:600;color:#6b7280;cursor:pointer;';
+
+        const dot1 = document.createElement('span'); dot1.style.cssText = 'opacity:.6;'; dot1.textContent = '\u00B7';
+        const time = document.createElement('span');
+        time.textContent = 'Just now';
+
+        wrap.appendChild(likeWrap);
+        wrap.appendChild(countSpan);
+        if (!isReply) {
+          wrap.appendChild(dot1);
+          wrap.appendChild(replyBtn);
+        }
+        const dot2 = document.createElement('span'); dot2.style.cssText = 'opacity:.6;'; dot2.textContent = '\u00B7';
+        wrap.appendChild(dot2);
+        wrap.appendChild(time);
+
+        return { wrap, replyBtn };
+      }
+
+      function createCommentRow(name, text, isReply, imagePathOrDataUrl, isDataUrl) {
         const row = document.createElement('div');
-        row.className = 'flc-comment-row';
-        row.innerHTML = `
-            <div style="width:34px;height:34px;border-radius:50%;background:#006633;color:#ffffff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;flex-shrink:0;">
-                ${name.split(' ').map(p => p[0]).slice(0, 2).join('')}
-            </div>
-            <div class="flc-bubble-col" style="background:#ffffff;border:2px solid #006633;border-radius:12px;padding:8px 12px;">
-                <div style="font-weight:800;font-size:13px;color:#006633;">${name}</div>
-                <div style="font-size:13.5px;font-weight:500;">${text}</div>
-            </div>
-        `;
-        commentsEl.prepend(row);
-        count++;
-        countEl.textContent = count;
-    }
+        row.className = 'comment-row';
 
-    [
-        ["Chinedu Okafor", comments[0]],
-        ["Amina Yusuf", comments[1]],
-        ["Tunde Adeyemi", comments[2]]
-    ].reverse().forEach(([n, t]) => addComment(n, t));
+        const avatar = createAvatarEl(name, isReply ? 26 : 32);
 
-    document.getElementById('flcComposerForm').addEventListener('submit', function (e) {
-        e.preventDefault();
-        const input = document.getElementById('flcComposerInput');
-        const val = input.value.trim();
-        if (!val) return;
-        addComment("You", val);
-        input.value = "";
-    });
+        const col = document.createElement('div');
+        col.className = 'comment-bubble';
+        col.style.cssText = 'flex:1;min-width:0;';
 
-    let likeTotal = 1248, shareTotal = 92, liked = false;
-    document.getElementById('flcPostLikeBtn').addEventListener('click', () => {
-        liked = !liked;
-        likeTotal += liked ? 1 : -1;
-        document.getElementById('flcLikeTotal').textContent = likeTotal.toLocaleString();
-    });
-    document.getElementById('flcPostCommentBtn').addEventListener('click', () => {
-        document.getElementById('flcComposerInput').focus();
-    });
-    document.getElementById('flcPostShareBtn').addEventListener('click', () => {
-        shareTotal++;
-        document.getElementById('flcShareCount').textContent = `${shareTotal} shares`;
-    });
+        const bubble = document.createElement('div');
+        bubble.className = 'bubble-inner';
+        const nameEl = document.createElement('span');
+        nameEl.className = 'name';
+        nameEl.textContent = name;
+        const textEl = document.createElement('span');
+        textEl.className = 'text';
+        textEl.textContent = text;
+        bubble.appendChild(nameEl);
+        bubble.appendChild(textEl);
 
-    setInterval(() => {
-        const who = names[Math.floor(Math.random() * names.length)];
-        typingEl.textContent = `${who} is typing…`;
+        const likeSeed = isReply ? Math.floor(Math.random() * 6) : Math.floor(Math.random() * 30);
+        const { wrap: actions, replyBtn } = makeActions(isReply, likeSeed);
+
+        col.appendChild(bubble);
+
+        if (imagePathOrDataUrl) {
+          const imgEl = isDataUrl
+            ? createCommentImageFromDataUrl(imagePathOrDataUrl)
+            : createCommentImage(imagePathOrDataUrl);
+          col.appendChild(imgEl);
+        }
+
+        col.appendChild(actions);
+
+        let repliesEl = null;
+        let replyComposerShown = false;
+
+        if (!isReply) {
+          repliesEl = document.createElement('div');
+          repliesEl.className = 'replies-container';
+          col.appendChild(repliesEl);
+
+          replyBtn.addEventListener('click', () => {
+            if (replyComposerShown) {
+              const existing = col.querySelector('.reply-composer');
+              if (existing) existing.remove();
+              replyComposerShown = false;
+              return;
+            }
+            replyComposerShown = true;
+            repliesEl.style.display = 'block';
+            const rc = document.createElement('div');
+            rc.className = 'reply-composer';
+            rc.style.cssText = 'margin:5px 0 0 10px;display:flex;gap:6px;';
+            const inp = document.createElement('input');
+            inp.type = 'text';
+            inp.placeholder = `Reply to ${name}\u2026`;
+            inp.maxLength = 150;
+            inp.style.cssText = 'flex:1;min-width:0;border:none;background:#f3f4f6;border-radius:14px;padding:6px 10px;font-size:16px;font-family:inherit;outline:none;box-sizing:border-box;';
+            const send = document.createElement('button');
+            send.type = 'button';
+            send.textContent = 'Post';
+            send.style.cssText = 'border:none;background:none;color:#1B74E4;font-weight:700;font-size:12px;cursor:pointer;font-family:inherit;padding:4px 6px;';
+            rc.appendChild(inp);
+            rc.appendChild(send);
+            col.insertBefore(rc, repliesEl);
+            inp.focus();
+
+            function submitReply() {
+              const val = inp.value.trim();
+              if (!val) return;
+              const r = createCommentRow('You', val, true);
+              repliesEl.appendChild(r.row);
+              repliesEl.style.display = 'block';
+              bumpCount();
+              rc.remove();
+              replyComposerShown = false;
+            }
+            send.addEventListener('click', submitReply);
+            inp.addEventListener('keydown', e => { if (e.key === 'Enter') submitReply(); });
+          });
+        }
+
+        row.appendChild(avatar);
+        row.appendChild(col);
+
+        return { row, repliesEl };
+      }
+
+      function appendTopLevel(name, text, imagePath) {
+        const { row, repliesEl } = createCommentRow(name, text, false, imagePath, false);
+        listEl.prepend(row);
+        bumpCount();
+        const id = idSeq++;
+        commentStore.unshift({ id, repliesEl });
+        if (commentStore.length > 50) commentStore.pop();
+        if (isNearTop()) scrollToTop();
+        return id;
+      }
+
+      function appendReply(repliesEl, name, text, imagePath, isDataUrl) {
+        repliesEl.style.display = 'block';
+        const { row } = createCommentRow(name, text, true, imagePath, isDataUrl);
+        repliesEl.appendChild(row);
+        bumpCount();
+        if (isNearTop()) scrollToTop();
+      }
+
+      function showTyping(name) {
+        const row = document.createElement('div');
+        row.style.cssText = 'display:flex;gap:7px;margin:9px 0;align-items:flex-end;animation:popIn .25s ease;';
+        const avatar = createAvatarEl(name, 32);
+        const bubble = document.createElement('div');
+        bubble.style.cssText = 'background:#f0f2f5;border-radius:15px;padding:9px 12px;display:inline-flex;align-items:center;gap:4px;';
+        [0, 1, 2].forEach(i => {
+          const dot = document.createElement('span');
+          dot.style.cssText = `width:5px;height:5px;border-radius:50%;background:#8A8D91;animation:flcBounce 1.1s infinite ease-in-out;animation-delay:${i * 0.15}s;display:inline-block;`;
+          bubble.appendChild(dot);
+        });
+        row.appendChild(avatar);
+        row.appendChild(bubble);
+        listEl.prepend(row);
+        if (isNearTop()) scrollToTop();
+        typingEl.textContent = `${name} is typing\u2026`;
+        return row;
+      }
+
+      function hideTyping(row) {
+        row.remove();
+        typingEl.textContent = '';
+      }
+
+      function seedInitialComments() {
+        const seedData = [];
+        for (let i = 0; i < 22; i++) {
+          const name = NAMES[i % NAMES.length];
+          const text = TOP_COMMENTS[i % TOP_COMMENTS.length];
+          const hasImage = i % 5 !== 0 && i % 7 !== 0;
+          const imgPath = hasImage ? COMMENT_IMAGES[i % COMMENT_IMAGES.length] : null;
+          const replyList = [];
+          const replyCount = i % 4 === 0 ? 0 : (i % 3);
+          for (let r = 0; r < replyCount; r++) {
+            replyList.push([NAMES[(i + r + 3) % NAMES.length], REPLIES[(i + r) % REPLIES.length]]);
+          }
+          seedData.push([name, text, imgPath, replyList]);
+        }
+
+        seedData.reverse().forEach(([name, text, imgPath, replies]) => {
+          const id = appendTopLevel(name, text, imgPath);
+          const entry = commentStore.find(c => c.id === id);
+          replies.forEach(([rn, rt]) => appendReply(entry.repliesEl, rn, rt));
+        });
+
+        scrollToTop();
+      }
+
+      function simulateOne() {
+        const asReply = commentStore.length > 0 && Math.random() < 0.35;
+        const name = pick(NAMES);
+
+        const typingRow = showTyping(name);
+        const delay = 900 + Math.random() * 1400;
+
         setTimeout(() => {
-            typingEl.textContent = '';
-            addComment(who, comments[Math.floor(Math.random() * comments.length)]);
-        }, 1200);
-    }, 8000);
-})();
-  </script>
-  <!-- BEGIN: Powered by Supercounters.com -->
-<center><script type="text/javascript" src="//widget.supercounters.com/ssl/online_i.js"></script><script type="text/javascript">sc_online_i(1742928,"ffffff","e61c1c");</script><!-- END: Powered by Supercounters.com -->
+          hideTyping(typingRow);
 
+          if (asReply) {
+            const topThree = commentStore.slice(0, Math.min(3, commentStore.length));
+            const target = pick(topThree);
+            const hasImg = Math.random() < 0.2;
+            appendReply(target.repliesEl, name, pick(REPLIES), hasImg ? pick(COMMENT_IMAGES) : null, false);
+            maybeChainReplies(target);
+          } else {
+            const text = pick(TOP_COMMENTS);
+            const hasImg = Math.random() < 0.4;
+            const id = appendTopLevel(name, text, hasImg ? pick(COMMENT_IMAGES) : null);
+            const entry = commentStore.find(c => c.id === id);
+            if (Math.random() < 0.45) {
+              maybeChainReplies(entry);
+            }
+          }
+        }, delay);
+      }
+
+      function maybeChainReplies(entry) {
+        const n = 1 + Math.floor(Math.random() * 3);
+        let i = 0;
+        function next() {
+          if (i >= n) return;
+          i++;
+          const name = pick(NAMES);
+          const trow = showTyping(name);
+          const d = 800 + Math.random() * 1200;
+          setTimeout(() => {
+            hideTyping(trow);
+            const hasImg = Math.random() < 0.15;
+            appendReply(entry.repliesEl, name, pick(REPLIES), hasImg ? pick(COMMENT_IMAGES) : null, false);
+            setTimeout(next, 600 + Math.random() * 900);
+          }, d);
+        }
+        setTimeout(next, 400);
+      }
+
+      const totalLikesEl = document.getElementById('totalLikes');
+      const shareCountEl = document.getElementById('shareCount');
+      const btnLikePost = document.getElementById('btnLikePost');
+      const btnCommentPost = document.getElementById('btnCommentPost');
+      const btnSharePost = document.getElementById('btnSharePost');
+
+      let likeTotal = 341;
+      let shareTotal = 18;
+      let postLiked = false;
+
+      function renderLikes() { totalLikesEl.textContent = likeTotal.toLocaleString(); }
+      function renderShares() { shareCountEl.textContent = shareTotal.toLocaleString() + ' shares'; }
+      renderLikes();
+      renderShares();
+
+      btnLikePost.addEventListener('click', () => {
+        postLiked = !postLiked;
+        likeTotal += postLiked ? 1 : -1;
+        btnLikePost.style.color = postLiked ? '#1B74E4' : '#6b7280';
+        renderLikes();
+      });
+
+      btnCommentPost.addEventListener('click', () => inputEl.focus());
+
+      btnSharePost.addEventListener('click', () => {
+        shareTotal += 1;
+        renderShares();
+      });
+
+      setInterval(() => {
+        if (Math.random() < 0.6) { likeTotal += 1; renderLikes(); }
+      }, 5000 + Math.random() * 4000);
+
+      setInterval(() => {
+        if (Math.random() < 0.3) { shareTotal += 1; renderShares(); }
+      }, 9000 + Math.random() * 6000);
+
+      function loop() {
+        simulateOne();
+        const next = 3000 + Math.random() * 700;
+        setTimeout(loop, next);
+      }
+
+      attachBtn.addEventListener('click', () => fileInput.click());
+
+      fileInput.addEventListener('change', () => {
+        const file = fileInput.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          pendingImage = e.target.result;
+          attachImg.src = pendingImage;
+          attachPreview.style.display = 'block';
+        };
+        reader.readAsDataURL(file);
+      });
+
+      attachRemove.addEventListener('click', () => {
+        pendingImage = null;
+        fileInput.value = '';
+        attachPreview.style.display = 'none';
+      });
+
+      formEl.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const val = inputEl.value.trim();
+        if (!val && !pendingImage) return;
+
+        const id = appendTopLevel('You', val || ' ', pendingImage);
+        if (pendingImage) {
+          const row = listEl.firstElementChild;
+          const existingImg = row.querySelector('.flc-comment-image');
+          if (existingImg) existingImg.remove();
+          row.querySelector('.comment-bubble').insertBefore(
+            createCommentImageFromDataUrl(pendingImage),
+            row.querySelector('.comment-meta')
+          );
+        }
+
+        inputEl.value = '';
+        pendingImage = null;
+        fileInput.value = '';
+        attachPreview.style.display = 'none';
+        scrollToTop();
+
+        if (Math.random() < 0.5) {
+          const entry = commentStore.find(c => c.id === id);
+          setTimeout(() => maybeChainReplies(entry), 1500 + Math.random() * 1500);
+        }
+      });
+
+      seedInitialComments();
+      setTimeout(loop, 2500);
+    })();
+
+    // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+    // 3. TOAST NOTIFICATIONS
+    // â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+    (function () {
+      const messages = [
+        '\u20A650,000 sent to Chinedu Okafor \u00B7 OPay',
+        '\u20A650,000 sent to Amina Ibrahim \u00B7 UBA',
+        '\u20A650,000 sent to Adewale Johnson \u00B7 GTBank',
+        '\u20A650,000 sent to Nneka Eze \u00B7 FCMB',
+        '\u20A650,000 sent to Tobi Williams \u00B7 Access Bank',
+        '\u20A650,000 sent to Musa Abdullahi \u00B7 Fidelity Bank',
+        '\u20A650,000 sent to Zainab Ahmed \u00B7 Sterling Bank',
+        '\u20A650,000 sent to Emeka Nwosu \u00B7 Wema Bank',
+        '\u20A650,000 sent to Grace Okoro \u00B7 Access Bank',
+        '\u20A650,000 sent to Daniel Adekunle \u00B7 OPay',
+        '\u20A650,000 sent to Kelechi Obi \u00B7 OPay',
+        '\u20A650,000 sent to Ibrahim Sani \u00B7 Fidelity Bank',
+        '\u20A650,000 sent to Funmi Adebayo \u00B7 UBA',
+        '\u20A650,000 sent to Chisom Nwankwo \u00B7 Keystone Bank',
+        '\u20A650,000 sent to Samuel Falana \u00B7 FCMB',
+        '\u20A650,000 sent to Hauwa Yusuf \u00B7 Sterling Bank',
+        '\u20A650,000 sent to Uche Nnamdi \u00B7 Wema Bank',
+        '\u20A650,000 sent to Folake Ogunleye \u00B7 OPay',
+        '\u20A650,000 sent to Ismail Sule \u00B7 Union Bank',
+        '\u20A650,000 sent to Ngozi Chukwu \u00B7 Keystone Bank'
+      ];
+
+      const toast = document.getElementById('notification');
+
+      function showToast() {
+        const msg = messages[Math.floor(Math.random() * messages.length)];
+        toast.textContent = msg;
+        toast.style.display = 'block';
+        setTimeout(() => { toast.style.display = 'none'; }, 3200);
+      }
+
+      setInterval(showToast, 7000);
+      setTimeout(showToast, 1500);
+    })();
+  </script>
  </body>
 </html>
